@@ -155,3 +155,7 @@
 2. プロジェクト固有ルール（`AGENTS.md`、`RULE.md` 等）
 3. 本グローバルルール
 4. その他の指示・テンプレート
+
+## 2-5. 明示的な禁止事項
+
+- Microsoft Edge Beta 一式（`/Applications/Microsoft Edge Beta.app`、`~/Library/Application Support/Microsoft Edge Beta`、`~/Library/Caches/Microsoft Edge Beta`）は削除禁止。ネット用アカウントとリアル用アカウントの使い分けに使用中。削除の提案もしない。
