@@ -629,6 +629,21 @@
       ],
       "enabled": false,
       "type": "local"
+    },
+    "servers": {
+      "browse": {
+        "type": "local",
+        "command": [
+          "/Users/fur-dev/.local/bin/browse",
+          "mcp"
+        ],
+        "cwd": "/Users/fur-dev",
+        "pool": true,
+        "environment": {
+          "OPENCODE_BROWSER_RUNTIME": "auto-update"
+        },
+        "enabled": false
+      }
     }
   },
   "plugins": [
