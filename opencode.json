@@ -647,6 +647,7 @@
     }
   },
   "plugins": [
-    "@dietrichgebert/ponytail"
+    "@dietrichgebert/ponytail",
+    "-opencode.browser"
   ]
 }
