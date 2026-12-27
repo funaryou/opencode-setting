@@ -6,3 +6,5 @@ package-lock.json
 bun.lock
 .env
 service.json
+tools/free-models/out/
+__pycache__/
